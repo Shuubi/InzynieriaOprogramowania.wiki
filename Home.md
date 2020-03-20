@@ -13,7 +13,7 @@ C# - WPF/Windows Forms
 * widok z góry 
 * interakcje z obiektami na mapie, aby dojść do dalszych lokacji
 
-# **Co będzie zawierała gra?:**
+# **Co będzie zawierała gra?**
 * ruch głównej postaci,
 * kilka niezależnych lokacji,
 * detekcje kolizji oraz różne reakcje na kolizję (zatrzymanie ruchu postaci, przesuwanie niektórych obiektów po mapie, przechodzenie przez drzwi do innej lokacji, reakcje na obiekty zawarte w ekwipunku),
